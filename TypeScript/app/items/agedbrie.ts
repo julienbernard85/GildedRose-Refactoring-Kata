@@ -7,10 +7,7 @@ export class AgedBrie extends UpdatableItem {
         if (this.quality < 50) {
             this.quality++;
         }
-
-        if (this.sellIn < 0 && this.quality < 50) {
-            this.quality++;
-        }
+        
         this.normalizeQuality();
     }
 }

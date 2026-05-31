@@ -1,11 +1,11 @@
-import { Item } from "./item";
-import { UpdatableItem } from "./updatable_item";
-import { NormalItem } from "./normal_item";
-import { AgedBrie } from "./agedbrie";
-import { BackstagePass } from "./backstage_pass";
-import { Sulfuras } from "./sulfuras";
-import { ConjuredItem } from "./conjured_items";
-import { AGED_BRIE, BACKSTAGE_PASSES, SULFURAS, CONJURED } from "./constants";
+import { Item } from "./items/item";
+import { UpdatableItem } from "./items/updatable_item";
+import { NormalItem } from "./items/normal_item";
+import { AgedBrie } from "./items/agedbrie";
+import { BackstagePass } from "./items/backstage_pass";
+import { Sulfuras } from "./items/sulfuras";
+import { ConjuredItem } from "./items/conjured_items";
+import { AGED_BRIE, BACKSTAGE_PASSES, SULFURAS, CONJURED } from "./utils/constants";
 
 export class GildedRose {
   items: Array<Item>;
